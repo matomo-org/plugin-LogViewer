@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "모든 심각도",
+        "ClickToSearchForThis": "이 용어로 검색하려면 클릭하세요",
+        "CurrentLogConfigIs": "로깅 설정은 다음과 같습니다: %s. 로깅 설정에 대해 자세히 알아보려면 클릭하세요.",
+        "ExportThisSearch": "최신 항목 %2$s개를 포함하여 이 검색 결과를 %1$s 형식으로 내보냅니다. 다운로드에 몇 분이 걸릴 수 있습니다…",
+        "LogViewer": "로그 뷰어",
+        "Message": "메시지",
+        "NoSupportedLogWriterConfiguredMessage": "과거에 설정된 기록기가 있으면 이전 로그는 계속 볼 수 있지만 새 로그는 표시되지 않습니다. %1$s지원되는 로그 기록기를 설정하는 방법%2$s을 자세히 알아보세요. 지원되는 기록기: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "지원되는 로그 기록기가 설정되어 있지 않습니다",
+        "RequestId": "요청 ID",
+        "SearchHelp": "검색은 대소문자를 구분하지 않습니다. 정규 표현식을 사용하는 경우 '['와 같은 문자를 이스케이프해야 할 수 있습니다(예: '\\[').",
+        "SearchPattern": "검색 패턴",
+        "Severity": "심각도",
+        "Tag": "태그",
+        "UseRegExp": "정규 표현식 사용"
+    }
+}
