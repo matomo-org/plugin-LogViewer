@@ -1,6 +1,6 @@
 ## Changelog
 
-* 6.0.5 - Updated translations
+* 6.0.5 - 2026-12-07 - Updated translations
 * 6.0.4 - 2026-11-23 - Updated translations
 * 6.0.3 - 2026-11-09 - Log Viewer API requests for an unknown log source, or without a source when it can't be detected, now return HTTP 400
 * 6.0.2 - 2026-10-12 Aligned the Log Viewer search field with the controls beside it
