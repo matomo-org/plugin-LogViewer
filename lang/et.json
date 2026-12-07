@@ -1,10 +1,18 @@
 {
     "LogViewer": {
+        "AnySeverity": "Kõik raskusastmed",
+        "ClickToSearchForThis": "Klõpsa selle mõiste otsimiseks",
+        "CurrentLogConfigIs": "Logimine on seadistatud järgmiselt: %s. Klõpsa, et lugeda lähemalt logimise seadistamise kohta.",
+        "ExportThisSearch": "Ekspordi see otsing vormingus %1$s koos viimase %2$s kirjega. Allalaadimine võib võtta mõne minuti…",
         "LogViewer": "Logi vaataja",
-        "Severity": "Tõsidus",
-        "SearchPattern": "Otsingumuster",
-        "Tag": "Silt",
+        "Message": "Sõnum",
+        "NoSupportedLogWriterConfiguredMessage": "Kui mõni oli varem seadistatud, saad endiselt vaadata vanu logisid, kuid uusi ei kuvata. Loe lähemalt, %1$skuidas seadistada toetatud logikirjutajat%2$s. Toetatud on: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Ühtegi toetatud logikirjutajat pole seadistatud",
         "RequestId": "Päringu ID",
-        "Message": "Sõnum"
+        "SearchHelp": "Otsing ei erista suur- ja väiketähti. Kui regulaaravaldised on lubatud, võib olla vaja paomärgistada sellised märgid nagu '[' (nt '\\[').",
+        "SearchPattern": "Otsingumuster",
+        "Severity": "Tõsidus",
+        "Tag": "Silt",
+        "UseRegExp": "Kasuta regulaaravaldisi"
     }
 }
