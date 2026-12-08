@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "Bármely súlyosság",
+        "ClickToSearchForThis": "Kattintson a kifejezés kereséséhez",
+        "CurrentLogConfigIs": "A naplózás jelenlegi beállítása: %s. Kattintson a naplózás konfigurálásával kapcsolatos további információkért.",
+        "ExportThisSearch": "Exportálja ezt a keresést %1$s formátumban, a legutóbbi %2$s bejegyzéssel. A letöltés néhány percet vehet igénybe…",
+        "LogViewer": "Naplómegjelenítő",
+        "Message": "Üzenet",
+        "NoSupportedLogWriterConfiguredMessage": "Ha korábban volt ilyen beállítva, a régi naplókat továbbra is megtekintheti, de az újak nem jelennek meg. További információ a %1$stámogatott naplóíró beállításáról%2$s. Támogatott naplóírók: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Nincs támogatott naplóíró beállítva",
+        "RequestId": "Kérésazonosító",
+        "SearchHelp": "A keresés nem különbözteti meg a kis- és nagybetűket. Ha a reguláris kifejezések engedélyezve vannak, az olyan karaktereket, mint a „[”, escape-elni kellhet (például „\\[”).",
+        "SearchPattern": "Keresési minta",
+        "Severity": "Súlyosság",
+        "Tag": "Címke",
+        "UseRegExp": "Reguláris kifejezések használata"
+    }
+}
