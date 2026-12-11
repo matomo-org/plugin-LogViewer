@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "Kwalunkwe Severità",
+        "ClickToSearchForThis": "Ikklikkja biex tfittex dan it-terminu",
+        "CurrentLogConfigIs": "Ir-reġistrar huwa kkonfigurat kif ġej: %s, ikklikkja biex taqra aktar dwar il-konfigurazzjoni tar-reġistrar.",
+        "ExportThisSearch": "Esporta din it-tfittxija bħala %1$s li fih l-aħħar %2$s entrati. It-tniżżil jista' jieħu ftit minuti…",
+        "LogViewer": "Wiri tar-Reġistri",
+        "Message": "Messaġġ",
+        "NoSupportedLogWriterConfiguredMessage": "Jekk wieħed kien ikkonfigurat fil-passat, xorta tista' tara r-reġistri l-qodma iżda dawk il-ġodda mhux se jintwerew. Aqra aktar dwar %1$skif tikkonfigura kittieb tar-reġistri appoġġjat%2$s. Dawk appoġġjati huma: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "M'hemm l-ebda kittieb tar-reġistri appoġġjat ikkonfigurat",
+        "RequestId": "ID tat-Talba",
+        "SearchHelp": "It-tfittxija ma tagħmilx distinzjoni bejn ittri kbar u żgħar. Jekk l-espressjonijiet regolari jkunu attivati, jista' jkun meħtieġ li karattri bħal '[' jiġu preċeduti minn backslash (eż. '\\[').",
+        "SearchPattern": "Mudell tat-tfittxija",
+        "Severity": "Severità",
+        "Tag": "Tag",
+        "UseRegExp": "Uża espressjonijiet regolari"
+    }
+}
