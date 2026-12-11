@@ -1,6 +1,18 @@
 {
     "LogViewer": {
+        "AnySeverity": "Bet kuris rimtumo lygis",
+        "ClickToSearchForThis": "Spustelėkite, kad ieškotumėte šio termino",
+        "CurrentLogConfigIs": "Žurnalų rašymas sukonfigūruotas taip: %s. Spustelėkite, kad sužinotumėte daugiau apie žurnalų rašymo konfigūravimą.",
+        "ExportThisSearch": "Eksportuoti šios paieškos rezultatus %1$s formatu (naujausių įrašų skaičius: %2$s). Atsisiuntimas gali užtrukti kelias minutes…",
+        "LogViewer": "Žurnalų peržiūra",
         "Message": "Žinutė",
-        "Tag": "Žymelė"
+        "NoSupportedLogWriterConfiguredMessage": "Jei tokia priemonė buvo sukonfigūruota anksčiau, vis dar galite peržiūrėti senus žurnalus, tačiau nauji nebus rodomi. Skaitykite daugiau apie tai, %1$skaip sukonfigūruoti palaikomą žurnalų rašymo priemonę%2$s. Palaikomos: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Nesukonfigūruota palaikoma žurnalų rašymo priemonė",
+        "RequestId": "Užklausos ID",
+        "SearchHelp": "Ieškant neskiriamos didžiosios ir mažosios raidės. Jei įjungtos reguliariosios išraiškos, prieš tokius simbolius kaip '[' gali reikėti įterpti kaitos ženklą (pavyzdžiui, '\\[').",
+        "SearchPattern": "Paieškos šablonas",
+        "Severity": "Rimtumo lygis",
+        "Tag": "Žymelė",
+        "UseRegExp": "Naudoti reguliariąsias išraiškas"
     }
 }
