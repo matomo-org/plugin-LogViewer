@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "Jebkura nopietnība",
+        "ClickToSearchForThis": "Noklikšķiniet, lai meklētu šo terminu",
+        "CurrentLogConfigIs": "Žurnalēšana ir konfigurēta šādi: %s; noklikšķiniet, lai uzzinātu vairāk par žurnalēšanas konfigurēšanu.",
+        "ExportThisSearch": "Eksportēt šo meklējumu kā %1$s ar jaunākajiem %2$s ierakstiem. Lejupielāde var aizņemt dažas minūtes…",
+        "LogViewer": "Žurnāla skatītājs",
+        "Message": "Ziņojums",
+        "NoSupportedLogWriterConfiguredMessage": "Ja tas bija konfigurēts iepriekš, joprojām varat skatīt vecos žurnālus, taču jaunie netiks rādīti. Lasiet vairāk par to, %1$skā konfigurēt atbalstītu žurnāla rakstītāju%2$s. Atbalstītie: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Nav konfigurēts atbalstīts žurnāla rakstītājs",
+        "RequestId": "Pieprasījuma ID",
+        "SearchHelp": "Meklēšana nav reģistrjutīga. Ja ir iespējotas regulārās izteiksmes, tādas rakstzīmes kā '[' var būt jāekranē (piemēram, '\\[').",
+        "SearchPattern": "Meklēšanas paraugs",
+        "Severity": "Nopietnība",
+        "Tag": "Atzīme",
+        "UseRegExp": "Izmantot regulārās izteiksmes"
+    }
+}
