@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "Ľubovoľná závažnosť",
+        "ClickToSearchForThis": "Kliknutím vyhľadajte tento výraz",
+        "CurrentLogConfigIs": "Zapisovanie denníkov je nakonfigurované takto: %s. Kliknutím zobrazíte ďalšie informácie o konfigurácii zapisovania denníkov.",
+        "ExportThisSearch": "Exportujte toto vyhľadávanie vo formáte %1$s s najnovšími záznamami v počte %2$s. Sťahovanie môže trvať niekoľko minút…",
+        "LogViewer": "Prehliadač denníkov",
+        "Message": "Správa",
+        "NoSupportedLogWriterConfiguredMessage": "Ak bol v minulosti nakonfigurovaný, staré záznamy môžete stále zobraziť, ale nové sa nezobrazia. Prečítajte si, %1$sako nakonfigurovať podporovaný zapisovač denníkov%2$s. Podporované sú: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Nie je nakonfigurovaný žiadny podporovaný zapisovač denníkov",
+        "RequestId": "ID požiadavky",
+        "SearchHelp": "Vyhľadávanie nerozlišuje veľké a malé písmená. Ak sú zapnuté regulárne výrazy, pred znaky ako '[' môže byť potrebné pridať spätnú lomku (napríklad '\\[').",
+        "SearchPattern": "Vyhľadávací vzor",
+        "Severity": "Závažnosť",
+        "Tag": "Značka",
+        "UseRegExp": "Použiť regulárne výrazy"
+    }
+}
