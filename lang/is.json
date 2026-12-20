@@ -1,1 +1,18 @@
-{}
+{
+    "LogViewer": {
+        "AnySeverity": "Hvaða alvarleiki sem er",
+        "ClickToSearchForThis": "Smelltu til að leita að þessu hugtaki",
+        "CurrentLogConfigIs": "Annálaskráning er stillt á eftirfarandi hátt: %s, smelltu til að lesa meira um stillingu annálaskráningar.",
+        "ExportThisSearch": "Flytja þessa leit út sem %1$s með nýjustu %2$s færslunum. Niðurhalið gæti tekið nokkrar mínútur…",
+        "LogViewer": "Annálaskoðari",
+        "Message": "Skilaboð",
+        "NoSupportedLogWriterConfiguredMessage": "Ef einn var stilltur áður geturðu enn skoðað gamla annála en nýir verða ekki sýndir. Lestu meira um %1$shvernig á að stilla studdan annálaritara%2$s. Studdir eru: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Enginn studdur annálaritari stilltur",
+        "RequestId": "Auðkenni beiðni",
+        "SearchHelp": "Ekki er gerður greinarmunur á há- og lágstöfum í leit. Ef reglulegar segðir eru virkar gæti þurft að setja bakstrik á undan stöfum eins og '[' (t.d. '\\[').",
+        "SearchPattern": "Leitarmynstur",
+        "Severity": "Alvarleiki",
+        "Tag": "Merki",
+        "UseRegExp": "Nota reglulegar segðir"
+    }
+}
