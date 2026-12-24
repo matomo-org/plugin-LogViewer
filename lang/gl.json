@@ -1,14 +1,18 @@
 {
     "LogViewer": {
-        "LogViewer": "Visor do rexistro",
-        "Severity": "Gravidade",
         "AnySeverity": "Calquera gravidade",
-        "SearchPattern": "Buscar patrón",
-        "SearchHelp": "A busca non distingue entre maiúsculas e minúsculas. Se se activan as expresións regulares pode que haxa que escapar algúns caracteres, como «[» (p.ex. «\\[»).",
-        "Tag": "Etiqueta",
-        "RequestId": "Solicitar identificador",
+        "ClickToSearchForThis": "Prema para buscar este termo",
+        "CurrentLogConfigIs": "O rexistro está configurado do seguinte xeito: %s; prema para obter máis información sobre como configuralo.",
+        "ExportThisSearch": "Exportar esta busca como %1$s coas últimas %2$s entradas. A descarga pode tardar uns minutos…",
+        "LogViewer": "Visor do rexistro",
         "Message": "Mensaxe",
-        "UseRegExp": "Usar expresións regulares",
-        "ClickToSearchForThis": "Prema para buscar este termo"
+        "NoSupportedLogWriterConfiguredMessage": "Se no pasado se configurou algún, aínda pode ver os rexistros antigos, pero non se mostrarán os novos. Máis información sobre %1$scomo configurar un método de escritura do rexistro compatible%2$s. Os métodos compatibles son: %3$s",
+        "NoSupportedLogWriterConfiguredTitle": "Non hai configurado ningún método de escritura do rexistro compatible",
+        "RequestId": "Solicitar identificador",
+        "SearchHelp": "A busca non distingue entre maiúsculas e minúsculas. Se se activan as expresións regulares pode que haxa que escapar algúns caracteres, como «[» (p.ex. «\\[»).",
+        "SearchPattern": "Buscar patrón",
+        "Severity": "Gravidade",
+        "Tag": "Etiqueta",
+        "UseRegExp": "Usar expresións regulares"
     }
 }
